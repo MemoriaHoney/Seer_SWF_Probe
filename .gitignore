@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+~$*.xlsx
+/Output/.seer-*/
+/Output/赛尔号SWF资源/**/*.part
